@@ -1,9 +1,9 @@
 {
  "design_support": {
-  "version": "1.2",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.2.exe",
-  "sha256": "697cbf535adc5b5dc372ae655d965e461c0cee89a155a97d7e512d27681fe9e3",
-  "notes": ""
+  "version": "1.3",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.3.exe",
+  "sha256": "988bd66854e3d7d0189bdaf2c92af642a54fa5d8f9c50261e570069e3d8da324",
+  "notes": "Stronger updater"
  },
  "print_board": {
   "version": "1.8",
