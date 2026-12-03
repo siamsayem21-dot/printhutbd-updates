@@ -6,9 +6,9 @@
   "notes": "Stronger updater"
  },
  "print_board": {
-  "version": "2.1",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v2.1.exe",
-  "sha256": "c25072ae46e09fe0267847c7f39a31238bc77a997fe0373c975bf8bd0f2a6e1a",
-  "notes": "No PIN for operators"
+  "version": "2.2",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v2.2.exe",
+  "sha256": "b9b2b321b2004560023e1d01acdc2594931c5610bf7b4c83e50d5e79a004b7bf",
+  "notes": "\u09ac\u09be\u0987\u09b0\u09c7 \u09a5\u09c7\u0995\u09c7 \u09a6\u09c7\u0996\u09be (board.inkbook.tech) + \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a1\u09bf\u09ad\u09be\u0987\u09b8"
  }
 }
