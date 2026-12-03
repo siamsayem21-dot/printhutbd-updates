@@ -6,9 +6,9 @@
   "notes": "Stronger updater"
  },
  "print_board": {
-  "version": "2.0",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v2.0.exe",
-  "sha256": "852b3c913db94053e7179c68f588b421b7c8dd349bbc29a7128f956053bd8876",
-  "notes": "Dashboard + one \u0995\u09ae\u09aa\u09cd\u09b2\u09bf\u099f folder"
+  "version": "2.1",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v2.1.exe",
+  "sha256": "c25072ae46e09fe0267847c7f39a31238bc77a997fe0373c975bf8bd0f2a6e1a",
+  "notes": "No PIN for operators"
  }
 }
