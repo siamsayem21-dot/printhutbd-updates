@@ -6,9 +6,9 @@
   "notes": "Stronger updater"
  },
  "print_board": {
-  "version": "2.2",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v2.2.exe",
-  "sha256": "b9b2b321b2004560023e1d01acdc2594931c5610bf7b4c83e50d5e79a004b7bf",
-  "notes": "\u09ac\u09be\u0987\u09b0\u09c7 \u09a5\u09c7\u0995\u09c7 \u09a6\u09c7\u0996\u09be (board.inkbook.tech) + \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a1\u09bf\u09ad\u09be\u0987\u09b8"
+  "version": "2.3",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v2.3.exe",
+  "sha256": "bc635973b1e3d840f9e6a84fe739e10083a96a9c7282da3fdb3d98b4241d2f5a",
+  "notes": "\u0993\u09af\u09bc\u09be\u09b0\u09cd\u0995 \u0985\u09b0\u09cd\u09a1\u09be\u09b0 \u099a\u09c7\u0995 + \u09a8\u09cb\u099f\u09bf\u09ab\u09bf\u0995\u09c7\u09b6\u09a8"
  }
 }
