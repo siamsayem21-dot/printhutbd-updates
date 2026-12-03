@@ -6,9 +6,9 @@
   "notes": ""
  },
  "print_board": {
-  "version": "1.4",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v1.4.exe",
-  "sha256": "370f3f1ccee8d4327c880b04e0cc4d8be091cf597a33bb2d1b66157a97c13802",
-  "notes": ""
+  "version": "1.5",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-PrintBoard-Setup-v1.5.exe",
+  "sha256": "357375d7c341a2d528f06a059cf00b26ca9d6a67b5a69b9bce3ab8ea08cbec4a",
+  "notes": "Simpler page: client folders"
  }
 }
