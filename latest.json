@@ -1,9 +1,9 @@
 {
  "design_support": {
-  "version": "1.4.7",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.4.7.exe",
-  "sha256": "056b1fbdeaebcde94f1181b61c5031d95f47317f7d44d96be4fefaca0eeaa459",
-  "notes": "\u09aa\u09c7\u099c \u09ac\u09be\u099b\u09be\u0987, Remove all, \u09b8\u09a4\u09b0\u09cd\u0995\u09a4\u09be\u09b0 \u0995\u09be\u09b0\u09a3 \u09b8\u09cd\u099f\u09cd\u09af\u09be\u099f\u09be\u09b8\u09c7 \u09a6\u09c7\u0996\u09be\u09af\u09bc"
+  "version": "1.4.8",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.4.8.exe",
+  "sha256": "a29823adbff59da211742ecf04b61b2737e64e43911129546b905100b14f4092",
+  "notes": "\u0986\u09b0\u09cd\u099f\u09ac\u09cb\u09b0\u09cd\u09a1 \u09ab\u09be\u0981\u0995\u09be \u09b9\u09b2\u09c7 \u09ab\u09be\u0981\u0995\u09be TIFF \u09a8\u09be \u09ac\u09be\u09a8\u09bf\u09af\u09bc\u09c7 \u0995\u09c0 \u0995\u09b0\u09a4\u09c7 \u09b9\u09ac\u09c7 \u09ac\u09b2\u09c7 \u09a6\u09c7\u09af\u09bc"
  },
  "print_board": {
   "version": "3.1",
