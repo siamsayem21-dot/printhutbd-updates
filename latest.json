@@ -1,9 +1,9 @@
 {
  "design_support": {
-  "version": "1.5.1",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.5.1.exe",
-  "sha256": "2b7d1838f7ffc8144cfa3153adfc6ef2ec9a5cbb3df5ef127fe5ccc52e2eff3d",
-  "notes": "\u09b2\u09bf\u0982\u0995 \u0995\u09b0\u09be \u099b\u09ac\u09bf \u09a0\u09bf\u0995\u09ae\u09a4\u09cb \u0986\u09b8\u09c7; \u099b\u09ac\u09bf \u09a8\u09be \u09aa\u09c7\u09b2\u09c7 \u09b8\u09a4\u09b0\u09cd\u0995 \u0995\u09b0\u09c7"
+  "version": "1.5.2",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.5.2.exe",
+  "sha256": "2041e09688f13527512ac85fa1c0b2a16f30c679b27dd958485141f8ac3a6402",
+  "notes": "TIFF/JPG/PNG/PSD/EPS/PDF/AI \u09b8\u09ac \u09a7\u09b0\u09a8\u09c7\u09b0 \u09ab\u09be\u0987\u09b2 \u09a8\u09c7\u09af\u09bc; CMYK \u09b0\u0982 \u09b9\u09c1\u09ac\u09b9\u09c1 \u09a5\u09be\u0995\u09c7"
  },
  "print_board": {
   "version": "3.1",
