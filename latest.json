@@ -1,9 +1,9 @@
 {
  "design_support": {
-  "version": "1.4.8",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.4.8.exe",
-  "sha256": "a29823adbff59da211742ecf04b61b2737e64e43911129546b905100b14f4092",
-  "notes": "\u0986\u09b0\u09cd\u099f\u09ac\u09cb\u09b0\u09cd\u09a1 \u09ab\u09be\u0981\u0995\u09be \u09b9\u09b2\u09c7 \u09ab\u09be\u0981\u0995\u09be TIFF \u09a8\u09be \u09ac\u09be\u09a8\u09bf\u09af\u09bc\u09c7 \u0995\u09c0 \u0995\u09b0\u09a4\u09c7 \u09b9\u09ac\u09c7 \u09ac\u09b2\u09c7 \u09a6\u09c7\u09af\u09bc"
+  "version": "1.4.9",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.4.9.exe",
+  "sha256": "17f99b57958bc9a21e0840314832e27b9cab15b4828d846a652f1e3836f753a1",
+  "notes": "Illustrator \u09a6\u09bf\u09af\u09bc\u09c7 \u09a8\u09bf\u099c\u09c7 .ai \u09aa\u09a1\u09bc\u09c7: \u0986\u09b0\u09cd\u099f\u09ac\u09cb\u09b0\u09cd\u09a1\u09c7\u09b0 \u09ac\u09be\u0987\u09b0\u09c7\u09b0 \u09a1\u09bf\u099c\u09be\u0987\u09a8\u0993 \u09a7\u09b0\u09c7, \u0995\u09cb\u09a8\u09cb \u09ac\u09be\u09a1\u09bc\u09a4\u09bf \u09a7\u09be\u09aa \u09b2\u09be\u0997\u09c7 \u09a8\u09be"
  },
  "print_board": {
   "version": "3.1",
