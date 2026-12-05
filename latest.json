@@ -1,9 +1,9 @@
 {
  "design_support": {
-  "version": "1.4.5",
-  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.4.5.exe",
-  "sha256": "08121a158507626fa687fdc6194d642a61d7f3122eeaf065cff363f35f787cfd",
-  "notes": "outline \u0995\u09b0\u09be \u09b2\u09c7\u09ac\u09c7\u09b2\u0993 OCR \u09a6\u09bf\u09af\u09bc\u09c7 \u09aa\u09a1\u09bc\u09c7; \u0997\u09be\u09af\u09bc\u09c7 \u09b2\u09be\u0997\u09be \u09a1\u09bf\u099c\u09be\u0987\u09a8\u0993 \u0986\u09b2\u09be\u09a6\u09be \u0995\u09b0\u09c7"
+  "version": "1.4.6",
+  "url": "https://raw.githubusercontent.com/siamsayem21-dot/printhutbd-updates/main/files/PrintHutBD-DesignSupport-Setup-v1.4.6.exe",
+  "sha256": "159e97131b011e78c4f6adc4278eba63fe6d6076f0475ef221da70a1a0c0a2db",
+  "notes": "\u09a1\u09bf\u099c\u09be\u0987\u09a8\u09c7\u09b0 \u0995\u09bf\u09a8\u09be\u09b0\u09be\u09af\u09bc \u09b8\u09be\u09a6\u09be \u09a6\u09be\u0997 \u0986\u09b0 \u09a5\u09be\u0995\u09ac\u09c7 \u09a8\u09be"
  },
  "print_board": {
   "version": "3.1",
